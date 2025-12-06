@@ -1,0 +1,23 @@
+h3{
+    color: black;
+    background-color: rgb(156, 202, 156);
+    border: 0ch;
+    border-color: beige;
+}
+table,th,td{
+    border: 1px solid black ;
+    border-collapse: collapse;     
+    background-color: beige;
+}
+.itbody
+{
+    background-color: darkseagreen;
+    border: 8px;
+    margin: 40px;
+    padding-bottom: 5px;
+
+}
+image{
+    height: 5px;
+    width: 10px;
+}
